@@ -13,11 +13,7 @@ Upload a PDF resume and get:
 - ✅ Career recommendations tailored to a target role
 - ✅ A quick 0–100 quality + ATS-friendliness score
 
-## 🖥️ Demo
 
-<p align="center">
-  <img src="assets/images/demo.png" width="900">
-</p>
 
 ## 🏗️ Architecture
 
