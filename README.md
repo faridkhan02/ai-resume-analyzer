@@ -15,7 +15,9 @@ Upload a PDF resume and get:
 
 ## 🖥️ Demo
 
-![screenshot](docs/screenshot.png)
+<p align="center">
+  <img src="assets/images/demo.png" width="900">
+</p>
 
 ## 🏗️ Architecture
 
