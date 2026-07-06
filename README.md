@@ -65,10 +65,6 @@ Open the URL Streamlit prints (usually `http://localhost:8501`).
 - [ ] Resume-vs-job-description match scoring
 - [ ] Support for DOCX uploads
 
-## 📄 License
 
-MIT — free to use, modify, and share.
-
----
 
 Built with [Streamlit](https://streamlit.io) + [Ollama](https://ollama.com) + Gemma.
